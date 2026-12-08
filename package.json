@@ -1,0 +1,19 @@
+{
+  "name": "aego",
+  "version": "1.0.0",
+  "description": "Aego - a freelancing platform that empowers passions to help people. Startup Weekend Hong Kong Alpha.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js test",
+    "test": "node app.js test"
+  },
+  "dependencies": {
+    "express": "^4.13.4"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}
